@@ -1,0 +1,41 @@
+main {
+    display: flex;
+    flex-direction: column;
+}
+
+img {
+    border: solid white 2px;
+    border-radius: 1em;
+}
+
+.hero {
+    margin: auto;
+}
+
+h1 {
+    margin: auto;
+}
+
+p {
+    margin: auto 2em;
+}
+
+.description {
+    width: 50%;
+    margin: 2em auto;
+}
+
+.card {
+    width: 70%;
+    margin: 1em auto;
+    display: flex;
+}
+
+.card div {
+    display: flex;
+    flex-direction: column;
+}
+
+h2 {
+    margin: auto;
+}

@@ -68,7 +68,7 @@
                             <figcaption>Voice Controlled Museum Site</figcaption>
                         </figure>
                     </a>
-                    <a class="card" href="#">
+                    <a class="card" href="../pages/rc-dalek.html">
                         <figure>
                             <img src="../images/projects/dalek.png" alt="egg" width="300" height="200">
                             <figcaption>RC Dalek Site</figcaption>
@@ -87,51 +87,6 @@
         <p>Contact me: <a href="mailto:charliewightmanchonk@outlook.com">charliewightmanchonk@outlook.com</a></p>
         <p>Elsewhere: <a href="https://www.linkedin.com/in/charlie-wightman/" target="_blank">LinkedIn</a> <a href="https://www.github.com/charlierw1" target="_blank">GitHub</a></p>
     </footer>
-    <script>
-        const track = document.getElementById('carouselTrack');
-        const cards = Array.from(track.querySelectorAll('.card'));
-        let current = 1;
-        let offset = 0;
-        let step = 0;
-
-        function init() {
-            const wrapper = track.parentElement;
-            const wrapperRect = wrapper.getBoundingClientRect();
-            const c0 = cards[0].getBoundingClientRect();
-            const c1 = cards[1].getBoundingClientRect();
-            step = (c1.left + c1.width / 2) - (c0.left + c0.width / 2);
-            const targetRect = cards[current].getBoundingClientRect();
-            const wrapperCenter = wrapperRect.left + wrapperRect.width / 2;
-            const cardCenter = targetRect.left + targetRect.width / 2;
-            offset = wrapperCenter - cardCenter;
-            track.style.transform = `translateX(${offset}px)`;
-        }
-
-        document.getElementById('left').addEventListener('click', () => {
-            if (current > 0) {
-                current--;
-                offset += step;
-                track.style.transform = `translateX(${offset}px)`;
-            }
-        });
-
-        document.getElementById('right').addEventListener('click', () => {
-            if (current < cards.length - 1) {
-                current++;
-                offset -= step;
-                track.style.transform = `translateX(${offset}px)`;
-            }
-        });
-
-        document.getElementById('drop').addEventListener('click', () => {
-            const plunger = document.querySelector('.plunger');
-            plunger.classList.add('dropping');
-            setTimeout(() => {
-                window.location.href = '#';
-            }, 1200);
-        });
-
-        init();
-    </script>
+    <script src="../js/projects.js" defer></script>
 </body>
 </html>
