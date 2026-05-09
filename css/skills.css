@@ -115,10 +115,16 @@ body.skills-page main > h1 {
     height: clamp(20em, 30vw, 30em);
     transform-origin: center center;
     transform: translate(-50%, -50%) rotate(var(--angle)) translateY(calc(var(--orbit-radius) * -1));
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
 }
 
-svg {
-    width: 100%;
+.skill img {
+    width: auto;
+    height: clamp(8em, 13vw, 13em);
+    object-fit: contain;
+    filter: brightness(0) invert(1);
 }
 
 h2 {
