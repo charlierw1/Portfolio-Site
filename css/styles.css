@@ -49,8 +49,21 @@ header div {
 }
 
 header svg {
-    width: 3em;
-    height: 3em;
+    width: clamp(1.5rem, 4vw, 3em);
+    height: clamp(1.5rem, 4vw, 3em);
+}
+
+header img {
+    width: clamp(3rem, 6vw, 6rem);
+    height: clamp(3rem, 6vw, 6rem);
+    border: none;
+    outline: none;
+}
+
+header p {
+    font-size: clamp(1.2rem, 2.5vw, 2.5rem);
+    font-weight: 900;
+    margin: 0;
 }
 
 header nav ul {

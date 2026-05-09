@@ -36,7 +36,8 @@ button {
     border: none;
 }
 
-button svg {
+button svg,
+button img {
     width: 100%;
     height: 100%;
     color: white;
@@ -45,6 +46,10 @@ button svg {
 
 button svg:hover {
     color: gray;
+}
+
+button img:hover {
+    filter: brightness(0.5);
 }
 
 .carousel-wrapper {
@@ -91,6 +96,17 @@ button svg:hover {
 .card {
     grid-row: 3;
     width: 100em;
+}
+
+@media (max-width: 600px) {
+    .grabber {
+        width: 60%;
+    }
+
+    .projects .card {
+        flex: 0 0 80%;
+        margin: 0 5%;
+    }
 }
 
 figure img {
