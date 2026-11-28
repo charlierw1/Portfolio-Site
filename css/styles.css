@@ -205,7 +205,7 @@ main {
 footer {
     border-top: solid white 0.15em;
     display: flex;
-    flex-direction: column;
+    justify-content: center;
 }
 
 footer p {
