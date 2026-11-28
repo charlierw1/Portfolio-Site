@@ -111,6 +111,7 @@ button img:hover {
 
 figure img {
     width: 80%;
+    height: auto;
     border: white solid 2px;
 }
 

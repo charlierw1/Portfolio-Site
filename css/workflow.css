@@ -8,6 +8,7 @@ overflow-x: clip; /* Clips horizontal overflow without creating a scroll contain
 
 h1 {
     margin: 1em;
+    background-color: unset;
 }
 
 main {

@@ -28,6 +28,19 @@ a {
 
 p {
     font-family: "Inter", sans-serif;
+    padding: 0.5em;
+    background-color: rgba(0, 0, 0, 0.26);
+    border-radius: 1em;
+}
+
+h1 {
+    margin: auto;
+}
+
+h1, h2, h3 {
+    padding: 0.5em;
+    background-color: rgba(0, 0, 0, 0.26);
+    border-radius: 1em;
 }
 
 header {
@@ -73,6 +86,22 @@ header nav ul {
     padding: 0;
     gap: 0.25em;
     align-items: center;
+}
+
+header a {
+    color: white;
+}
+
+header li {
+    padding: 0.5em;
+    background-color: rgba(0, 0, 0, 0.26);
+    border-radius: 1em;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+header li:hover {
+    transform: translateY(-0.2em);
+    background-color: rgba(200, 245, 66, 0.2);
 }
 
 /* Hamburger toggle — visually hidden but keyboard accessible */
@@ -165,6 +194,12 @@ main {
     border-radius: 1em;
     padding: 0.5em;
     margin: 0.25em auto;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.cta-button:hover {
+    transform: translateY(-0.2em);
+    background-color: rgb(69, 66, 245);
 }
 
 footer {

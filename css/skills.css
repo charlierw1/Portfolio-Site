@@ -112,7 +112,7 @@ body.skills-page main > h1 {
 .skill {
     position: absolute;
     width: clamp(15em, 25vw, 20em);
-    height: clamp(20em, 30vw, 30em);
+    min-height: clamp(20em, 30vw, 30em);
     transform-origin: center center;
     transform: translate(-50%, -50%) rotate(var(--angle)) translateY(calc(var(--orbit-radius) * -1));
     display: flex;
