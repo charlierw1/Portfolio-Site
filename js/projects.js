@@ -11,9 +11,9 @@ function init() {
     const c1 = cards[1].getBoundingClientRect();
     step = (c1.left + c1.width / 2) - (c0.left + c0.width / 2);
     const targetRect = cards[current].getBoundingClientRect();
-    const wrapperCenter = wrapperRect.left + wrapperRect.width / 2;
-    const cardCenter = targetRect.left + targetRect.width / 2;
-    offset = wrapperCenter - cardCenter;
+    const trackRect = track.getBoundingClientRect();
+    const cardCenter = targetRect.left + targetRect.width / 2 - trackRect.left;
+    offset = wrapperRect.width / 2 - cardCenter;
     track.style.transform = `translateX(${offset}px)`;
 }
 
@@ -42,3 +42,4 @@ document.getElementById('drop').addEventListener('click', () => {
 });
 
 init();
+window.addEventListener('resize', init);
