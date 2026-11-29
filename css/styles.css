@@ -54,7 +54,7 @@ header {
     position: relative;
 }
 
-header div {
+header a {
     display: flex;
     justify-content: space-between;
     align-items: center;
