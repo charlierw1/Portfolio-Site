@@ -6,8 +6,11 @@ body {
     background-attachment: fixed;
     background-size: 100% 100%;
     color: white;
+    display: flex;
+    flex-direction: column;
     font-family: "Trade Winds", system-ui;
     margin: 0;
+    min-height: 100vh;
 }
 
 ul {
@@ -206,6 +209,7 @@ footer {
     border-top: solid white 0.15em;
     display: flex;
     justify-content: center;
+    margin-top: auto;
 }
 
 footer p {
